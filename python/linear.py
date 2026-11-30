@@ -10,10 +10,5 @@ for i in range(len(arr)):
         print("Element found at index:", i)
         found = True
         break
-
-
-
-
-
 if not found:
     print("Element not found")
