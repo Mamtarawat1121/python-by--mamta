@@ -12,6 +12,10 @@ def quick_sort(arr):
 
 arr = [45, 23, 67, 12, 89, 34, 10]
 
+
+
 result = quick_sort(arr)
+
+
 
 print("Sorted Array:", result)
