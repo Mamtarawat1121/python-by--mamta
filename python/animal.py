@@ -9,6 +9,8 @@ class Cat:
 class Cow:
     def sound(self):
         print("mooing")
+ 
+ 
         
 i= [Dog(),Cat(),Cow()] 
 for val in i:
